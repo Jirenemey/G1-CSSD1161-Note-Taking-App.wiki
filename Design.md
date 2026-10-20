@@ -60,7 +60,7 @@ edit it, delete it, storage, and add tags and date to the note.
 _Source: [repo version at this commit](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/14b9b9f6b54657a53b5cd89921e319b579a56dbb/docs/design/data-content.md)_ 
 
 
-## Risks & Constraints
+# Risks & Constraints
 
 ## Reloading risks
 - What risks you could face up when the web is running
