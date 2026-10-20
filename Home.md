@@ -4,9 +4,10 @@ Home Page for G1's Note Taking App for CSSD1161.
 
 ## Design (jump to sections)
 - [User Stories & Acceptance](./Design#user-stories--acceptance)
-- [Architecture & Components](docs/design/Architecture.md)
-- [Data & Content](docs/design/data-content.md)
-- [Risks & Constraints](docs/design/Risk-constraints.md)
+- [Architecture & Components](./Design#Architecture--components)
+- [Data & Content](./Design#data--content)
+- [Risks & Constraints](./Design#Risks--constraints) 
+
 
 ## Proposal
 - Placeholder (Week 6)
