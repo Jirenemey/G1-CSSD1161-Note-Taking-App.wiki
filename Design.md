@@ -14,6 +14,9 @@
     -  **Given** I have written a note, **when** I organize by date, **then** I will have all my notes organized.
     - **Given** I have a to-do list, **when** I write my list, **then** I should be able to check off the tasks.
 
+_Source: [repo version at this commit](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/14b9b9f6b54657a53b5cd89921e319b579a56dbb/docs/design/user-stories.md)_ 
+
+
 ## Architecture & Components
 
 ## Context 
@@ -36,6 +39,9 @@
 ## Decisions
 - Add a search function that work with the content of a note. For example: A note containing a list of formulas. You are able to search for a specific formula from the main page of the app.
 
+_Source: [repo version at this commit](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/14b9b9f6b54657a53b5cd89921e319b579a56dbb/docs/design/Architecture.md)_ 
+
+
 ## Data & Content
 
 ## Functions of the app
@@ -51,6 +57,9 @@ edit it, delete it, storage, and add tags and date to the note.
 - <Decision> — owner, date yyyy/mm/dd
  - considering to add a calendar, and a reminder function - Sharon, 2026-10-20 
 
+_Source: [repo version at this commit](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/14b9b9f6b54657a53b5cd89921e319b579a56dbb/docs/design/data-content.md)_ 
+
+
 ## Risks & Constraints
 
 ## Reloading risks
@@ -61,3 +70,5 @@ edit it, delete it, storage, and add tags and date to the note.
 ## Next Steps
 - Check the code everytime
 - follow up align structure
+
+_Source: [repo version at this commit](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/14b9b9f6b54657a53b5cd89921e319b579a56dbb/docs/design/Risk-constraints.md)_ 
