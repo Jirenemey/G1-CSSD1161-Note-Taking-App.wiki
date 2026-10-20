@@ -17,12 +17,12 @@
 _Source: [repo version at this commit](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/14b9b9f6b54657a53b5cd89921e319b579a56dbb/docs/design/user-stories.md)_ 
 
 
-## Architecture & Components
+# Architecture & Components
 
-### Context 
+## Context 
    - This section covers the architecture and components of the app. How the work flow of the app works and what part each component plays in it.
 
-### Content
+## Content
    - Main page of the app
        - One page that has indivdual sections that refresh with use.
 
