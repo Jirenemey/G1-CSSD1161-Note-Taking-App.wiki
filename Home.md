@@ -1,1 +1,2 @@
-Welcome to the G1-CSSD1161-Note-Taking-App wiki!
+Home Page for G1's Note Taking App for CSSD1161.
+
