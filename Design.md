@@ -19,25 +19,25 @@ _Source: [repo version at this commit](https://github.com/Jirenemey/G1-CSSD1161-
 
 ## Architecture & Components
 
-## Context 
-- This section covers the architecture and components of the app. How the work flow of the app works and what part each component plays in it.
+### Context 
+   - This section covers the architecture and components of the app. How the work flow of the app works and what part each component plays in it.
 
-## Content
-- Main page of the app
-    - One page that has indivdual sections that refresh with use.
+### Content
+   - Main page of the app
+       - One page that has indivdual sections that refresh with use.
 
-- Create/Edit Component
-    - This section let's you create and edit notes, add tags, content, and a title.
+   - Create/Edit Component
+       - This section let's you create and edit notes, add tags, content, and a title.
 
-- List of Notes and Folders
-    - This component let's you view your notes and folders.
+   - List of Notes and Folders
+       - This component let's you view your notes and folders.
 
-- Filters
-    - Let's you filter out notes and folders based on tags and titles.
+   - Filters
+       - Let's you filter out notes and folders based on tags and titles.
 
 
 ## Decisions
-- Add a search function that work with the content of a note. For example: A note containing a list of formulas. You are able to search for a specific formula from the main page of the app.
+   - Add a search function that work with the content of a note. For example: A note containing a list of formulas. You are able to search for a specific formula from the main page of the app.
 
 _Source: [repo version at this commit](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/14b9b9f6b54657a53b5cd89921e319b579a56dbb/docs/design/Architecture.md)_ 
 
