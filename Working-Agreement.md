@@ -18,3 +18,5 @@
 1. Team Communication: We agreed to use Discord for group decisions, respond to messages within 24/48 hours, attend meetings on time, and give respectful feedback on Pull Requests.
 2. Team roles has been assigned by Ronen and every one agreed on it.
 3. Before adding changes in the project, we agreed to discuss the cahnges first and then merge our request.
+
+_Source: [repo version at this commit](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/a1a7c816f48a778f4051aa613f0004a6f05f9648/docs/working-agreements.md)_ 
