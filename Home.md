@@ -8,6 +8,8 @@ Home Page for G1's Note Taking App for CSSD1161.
 - [Data & Content](./Design#data--content)
 - [Risks & Constraints](./Design#Risks--constraints) 
 
+## Working Agreement
+- [Agreement Documentation](./Working-Agreement#working-agreement)
 
 ## Proposal
 - Placeholder (Week 6)
