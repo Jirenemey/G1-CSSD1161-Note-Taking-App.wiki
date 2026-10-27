@@ -1,5 +1,5 @@
 # Norms for channel
-## Decisions will made in discord group.
+## Decisions will be made on Discord.
 ## Response Time: should be between 24 till 48 hours.
 ## Meeting Etiquette: people of the group should be in the meeting at the time.
 ## PR tones should be respectful.
