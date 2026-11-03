@@ -11,5 +11,6 @@ Home Page for G1's Note Taking App for CSSD1161.
 ## Working Agreement
 - [Agreement Documentation](./Working-Agreement#working-agreement)
 
-## Proposal
-- Placeholder (Week 6)
+## Project
+- [Updates](./Project#current-version)
+- [Design Proposal](./Project#design-proposal)
