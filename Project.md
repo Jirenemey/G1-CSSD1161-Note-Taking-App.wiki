@@ -1,5 +1,5 @@
-# [Proposal](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/099d71277837143947e6022be97d8065c6260860/docs/design-proposal.md)
-# Team Design Document (with Figma)
+# Proposal
+## Team Design Document (with Figma)
 
 **Course:** CSSD1161 — Communication & Teamwork in Software Development  
 **Team:** G1 • **Repo:** [GitHub](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App) • **Term:** Fall Term
