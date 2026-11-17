@@ -65,4 +65,4 @@ _Source: [repo version at this commit](https://github.com/Jirenemey/G1-CSSD1161-
 
 ## [Update 2 (November 3rd 2026)](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/099d71277837143947e6022be97d8065c6260860/docs/project-update.md)
 
-## Update 3 (November 20th 2026)(https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/294f72bf88742e619dbfb6aa9954fda4d07ac660/docs/project-update.md)
+## [Update 3 (November 20th 2026)](https://github.com/Jirenemey/G1-CSSD1161-Note-Taking-App/blob/294f72bf88742e619dbfb6aa9954fda4d07ac660/docs/project-update.md)
